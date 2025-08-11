@@ -1,0 +1,5 @@
+{
+  "name": "iPhone Style Calculator",
+  "description": "A fully functional calculator with a user interface inspired by the iOS calculator. It features a sleek, dark-themed design with responsive buttons for all standard arithmetic operations.",
+  "requestFramePermissions": []
+}
